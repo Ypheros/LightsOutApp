@@ -1,0 +1,42 @@
+#include <windows.h>
+#include "lightsout.h"
+
+IDI_APP ICON "lightsout.ico"
+1 RT_MANIFEST "lightsout.manifest"
+
+IDD_SETTINGS DIALOGEX 0, 0, 220, 116
+STYLE DS_SHELLFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "lightsout settings"
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT           "Show lightsout in these places:", -1, 12, 10, 196, 10
+    AUTOCHECKBOX    "&Desktop", IDC_DESKTOP, 12, 26, 196, 12, WS_TABSTOP | WS_GROUP
+    AUTOCHECKBOX    "&Start menu", IDC_START, 12, 42, 196, 12, WS_TABSTOP
+    AUTOCHECKBOX    "System &tray, near the clock", IDC_TRAY, 12, 58, 196, 12, WS_TABSTOP
+    DEFPUSHBUTTON   "OK", IDOK, 104, 92, 50, 14, WS_TABSTOP | WS_GROUP
+    PUSHBUTTON      "Cancel", IDCANCEL, 158, 92, 50, 14, WS_TABSTOP
+END
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 1,1,0,0
+PRODUCTVERSION 1,1,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "lightsout"
+            VALUE "FileVersion", "1.1.0"
+            VALUE "ProductName", "lightsout"
+            VALUE "ProductVersion", "1.1.0"
+            VALUE "OriginalFilename", "lightsout.exe"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
